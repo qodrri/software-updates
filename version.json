@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "file": "releases/remoting_core.dll",
-  "checksum": "64FAA25D423A037EC356BC3CC751D344C3F2363118BE55311D21E2AEE53A475A",
+  "checksum": "DE689F696013F777AAC61C9BF6FCBAC95B10541BFB3C6AE774BDD11114C87F08",
   "size": 32736408,
-  "release_date": "2026-07-11"
+  "release_date": "2026-08-08"
 }
